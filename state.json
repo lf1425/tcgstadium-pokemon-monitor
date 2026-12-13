@@ -1,11 +1,11 @@
 {
   "initialized": true,
   "products": {
-    "pre-order-flowing-fists-elite-trainer-box-copy": {
-      "title": "(PRE-ORDER) Flowing Fists Booster Bundle",
-      "price": 39.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/pre-order-flowing-fists-elite-trainer-box-copy"
+    "mega-greninja-league-battle-deck": {
+      "title": "Mega Greninja League Battle Deck",
+      "price": 18.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/mega-greninja-league-battle-deck"
     },
     "30th-celebration-binder-collection-copy": {
       "title": "30th Celebration EX Tins (Styles May Vary) - 1 Unit",
@@ -115,30 +115,6 @@
       "available": true,
       "url": "https://tcg-stadium.com/products/pre-order-delta-reign-sleeved-booster-pack"
     },
-    "pre-order-30th-celebration-poster-collection-copy": {
-      "title": "30th Celebration Tech Sticker Collection (styles may vary)",
-      "price": 24.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/pre-order-30th-celebration-poster-collection-copy"
-    },
-    "pre-order-30th-celebration-ex-box-styles-may-vary-copy": {
-      "title": "30th Celebration Poster Collection",
-      "price": 22.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/pre-order-30th-celebration-ex-box-styles-may-vary-copy"
-    },
-    "pre-order-30th-celebration-elite-trainer-box-copy": {
-      "title": "30th Celebration Knock Out Collection Box",
-      "price": 14.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/pre-order-30th-celebration-elite-trainer-box-copy"
-    },
-    "pre-order-chaos-rising-build-battle-box-me04-chaos-rising": {
-      "title": "Chaos Rising Build & Battle Box - ME04: Chaos Rising",
-      "price": 29.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/pre-order-chaos-rising-build-battle-box-me04-chaos-rising"
-    },
     "pre-order-perfect-order-premium-checklane-blister-me03-perfect-order-styles-may-vary": {
       "title": "Perfect Order Single Pack Blister  - ME03: Perfect Order -(Styles May Vary)",
       "price": 9.99,
@@ -156,12 +132,6 @@
       "price": 94.99,
       "available": true,
       "url": "https://tcg-stadium.com/products/unova-heavy-hitters-premium-collection"
-    },
-    "pokemon-trading-card-game-scarlet-and-violet-journey-together-booster-sleeves-pack-styles-may-vary": {
-      "title": "Pokemon Trading Card Game: Scarlet and Violet Journey Together Booster Sleeves Pack (Styles May Vary)",
-      "price": 8.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/pokemon-trading-card-game-scarlet-and-violet-journey-together-booster-sleeves-pack-styles-may-vary"
     }
   },
   "heartbeat_test_sent": true,
