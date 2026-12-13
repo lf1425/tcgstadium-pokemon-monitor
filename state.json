@@ -132,6 +132,12 @@
       "price": 94.99,
       "available": false,
       "url": "https://tcg-stadium.com/products/unova-heavy-hitters-premium-collection"
+    },
+    "pokemon-scarlet-and-violet-151-mini-tins-preorder": {
+      "title": "Pokemon: Scarlet & Violet - 151 - Mini Tin Display (10)",
+      "price": 499.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/pokemon-scarlet-and-violet-151-mini-tins-preorder"
     }
   },
   "heartbeat_test_sent": true,
