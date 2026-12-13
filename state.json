@@ -130,7 +130,7 @@
     "unova-heavy-hitters-premium-collection": {
       "title": "Unova Heavy Hitters Premium Collection",
       "price": 94.99,
-      "available": true,
+      "available": false,
       "url": "https://tcg-stadium.com/products/unova-heavy-hitters-premium-collection"
     }
   },
