@@ -138,8 +138,14 @@
       "price": 479.99,
       "available": false,
       "url": "https://tcg-stadium.com/products/pokemon-scarlet-and-violet-151-mini-tins-preorder"
+    },
+    "pokemon-celebrations-mini-tin-display-8": {
+      "title": "25th Celebrations Mini Tin Display",
+      "price": 549.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/pokemon-celebrations-mini-tin-display-8"
     }
   },
   "heartbeat_test_sent": true,
-  "last_heartbeat_slot": "2026-12-17 12:00"
+  "last_heartbeat_slot": "2026-12-17 16:00"
 }
