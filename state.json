@@ -64,7 +64,7 @@
     "30th-celebration-figure-collection-mew-or-mewtow-1-figure-collection-per-order-styles-may-vary": {
       "title": "30th Celebration Figure Collection Mew or Mewtow (1 Figure Collection per Order) - Styles May Vary",
       "price": 43.99,
-      "available": true,
+      "available": false,
       "url": "https://tcg-stadium.com/products/30th-celebration-figure-collection-mew-or-mewtow-1-figure-collection-per-order-styles-may-vary"
     },
     "30th-celebration-ditto-premium-collection": {
@@ -118,19 +118,19 @@
     "pre-order-delta-reign-elite-trainer-box-copy": {
       "title": "Delta Reign 3-Pack Blister",
       "price": 15.99,
-      "available": true,
+      "available": false,
       "url": "https://tcg-stadium.com/products/pre-order-delta-reign-elite-trainer-box-copy"
     },
     "pre-order-delta-reign-booster-box-copy": {
       "title": "Delta Reign Elite Trainer Box",
       "price": 54.99,
-      "available": true,
+      "available": false,
       "url": "https://tcg-stadium.com/products/pre-order-delta-reign-booster-box-copy"
     },
     "pre-order-delta-reign-sleeved-booster-pack-copy": {
       "title": "Delta Reign Booster Box",
       "price": 161.99,
-      "available": true,
+      "available": false,
       "url": "https://tcg-stadium.com/products/pre-order-delta-reign-sleeved-booster-pack-copy"
     },
     "pre-order-delta-reign-sleeved-booster-pack": {
