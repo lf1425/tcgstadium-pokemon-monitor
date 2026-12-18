@@ -1,6 +1,12 @@
 {
   "initialized": true,
   "products": {
+    "2023-funko-pop-pokemon-advent-calendar": {
+      "title": "2023 Funko Pop Pokemon Advent Calendar",
+      "price": 54.99,
+      "available": false,
+      "url": "https://tcg-stadium.com/products/2023-funko-pop-pokemon-advent-calendar"
+    },
     "mega-greninja-league-battle-deck": {
       "title": "Mega Greninja League Battle Deck",
       "price": 18.99,
