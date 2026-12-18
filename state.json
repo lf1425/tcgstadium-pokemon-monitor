@@ -133,6 +133,12 @@
       "available": false,
       "url": "https://tcg-stadium.com/products/unova-heavy-hitters-premium-collection"
     },
+    "holiday-calendar-2025": {
+      "title": "Holiday Calendar 2025",
+      "price": 129.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/holiday-calendar-2025"
+    },
     "pokemon-scarlet-and-violet-151-mini-tins-preorder": {
       "title": "Pokemon: Scarlet & Violet - 151 - Mini Tin Display (10)",
       "price": 479.99,
@@ -147,5 +153,5 @@
     }
   },
   "heartbeat_test_sent": true,
-  "last_heartbeat_slot": "2026-12-17 20:00"
+  "last_heartbeat_slot": "2026-12-18 00:00"
 }
