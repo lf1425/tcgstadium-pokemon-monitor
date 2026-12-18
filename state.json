@@ -16,7 +16,7 @@
     "holiday-calendar-2025": {
       "title": "Holiday Calendar 2025",
       "price": 129.99,
-      "available": true,
+      "available": false,
       "url": "https://tcg-stadium.com/products/holiday-calendar-2025"
     },
     "pokemon-celebrations-mini-tin-display-8": {
@@ -165,5 +165,5 @@
     }
   },
   "heartbeat_test_sent": true,
-  "last_heartbeat_slot": "2026-12-18 00:00"
+  "last_heartbeat_slot": "2026-12-18 08:00"
 }
