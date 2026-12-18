@@ -4,12 +4,12 @@
     "pokemon-tcg-scarlet-violet-sv10-destined-rivals-booster-box": {
       "title": "Pokemon TCG: Scarlet & Violet SV10 - Destined Rivals Booster Box",
       "price": 369.99,
-      "available": false,
+      "available": true,
       "url": "https://tcg-stadium.com/products/pokemon-tcg-scarlet-violet-sv10-destined-rivals-booster-box"
     },
     "2023-funko-pop-pokemon-advent-calendar": {
       "title": "2023 Funko Pop Pokemon Advent Calendar",
-      "price": 54.99,
+      "price": 44.99,
       "available": true,
       "url": "https://tcg-stadium.com/products/2023-funko-pop-pokemon-advent-calendar"
     },
@@ -165,5 +165,5 @@
     }
   },
   "heartbeat_test_sent": true,
-  "last_heartbeat_slot": "2026-12-18 08:00"
+  "last_heartbeat_slot": "2026-12-18 12:00"
 }
