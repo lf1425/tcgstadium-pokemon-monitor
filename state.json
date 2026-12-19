@@ -21,7 +21,7 @@
     },
     "pokemon-celebrations-mini-tin-display-8": {
       "title": "25th Celebrations Mini Tin Display",
-      "price": 549.99,
+      "price": 514.99,
       "available": true,
       "url": "https://tcg-stadium.com/products/pokemon-celebrations-mini-tin-display-8"
     },
@@ -37,35 +37,11 @@
       "available": true,
       "url": "https://tcg-stadium.com/products/mega-greninja-league-battle-deck"
     },
-    "30th-celebration-binder-collection-copy": {
-      "title": "30th Celebration EX Tins (Styles May Vary) - 1 Unit",
-      "price": 29.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/30th-celebration-binder-collection-copy"
-    },
-    "mega-forces-tin-styles-may-vary-1-unit-at-random-copy": {
-      "title": "30th Celebration Binder Collection",
-      "price": 39.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/mega-forces-tin-styles-may-vary-1-unit-at-random-copy"
-    },
     "mega-forces-tin-styles-may-vary-1-unit-at-random": {
       "title": "Mega Forces Tin (Styles May Vary) - 1 Unit at Random",
       "price": 22.99,
       "available": true,
       "url": "https://tcg-stadium.com/products/mega-forces-tin-styles-may-vary-1-unit-at-random"
-    },
-    "30th-celebration-figure-collection-mew-or-mewtow-1-figure-collection-per-order-styles-may-vary": {
-      "title": "30th Celebration Figure Collection Mew or Mewtow (1 Figure Collection per Order) - Styles May Vary",
-      "price": 43.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/30th-celebration-figure-collection-mew-or-mewtow-1-figure-collection-per-order-styles-may-vary"
-    },
-    "30th-celebration-ditto-premium-collection": {
-      "title": "30th Celebration Ditto Premium Collection",
-      "price": 64.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/30th-celebration-ditto-premium-collection"
     },
     "shrouded-fable-kingdra-or-greninja-special-illustration-collection-styles-may-vary": {
       "title": "Shrouded Fable Kingdra or Greninja Special Illustration Collection (styles may vary)",
@@ -85,12 +61,6 @@
       "available": true,
       "url": "https://tcg-stadium.com/products/deck-crafters-collection-meowth-ex"
     },
-    "30th-celebration-ultra-premium-collection-day-or-night-1-ultra-premium-collection-per-order-styles-may-vary": {
-      "title": "30th Celebration Ultra Premium Collection Day Or Night (1 Ultra-Premium Collection per Order) - Styles May Vary",
-      "price": 279.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/30th-celebration-ultra-premium-collection-day-or-night-1-ultra-premium-collection-per-order-styles-may-vary"
-    },
     "2026-q4-mini-portfolio": {
       "title": "2026 Q4 Mini Portfolio",
       "price": 4.79,
@@ -103,36 +73,6 @@
       "available": true,
       "url": "https://tcg-stadium.com/products/pre-order-delta-reign-checklane-blister"
     },
-    "pre-order-delta-reign-3-pack-blister-copy": {
-      "title": "Delta Reign Booster Bundle",
-      "price": 23.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/pre-order-delta-reign-3-pack-blister-copy"
-    },
-    "pre-order-delta-reign-elite-trainer-box-copy": {
-      "title": "Delta Reign 3-Pack Blister",
-      "price": 15.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/pre-order-delta-reign-elite-trainer-box-copy"
-    },
-    "pre-order-delta-reign-booster-box-copy": {
-      "title": "Delta Reign Elite Trainer Box",
-      "price": 54.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/pre-order-delta-reign-booster-box-copy"
-    },
-    "pre-order-delta-reign-sleeved-booster-pack-copy": {
-      "title": "Delta Reign Booster Box",
-      "price": 161.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/pre-order-delta-reign-sleeved-booster-pack-copy"
-    },
-    "pre-order-delta-reign-sleeved-booster-pack": {
-      "title": "Delta Reign Sleeved Booster Pack",
-      "price": 3.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/pre-order-delta-reign-sleeved-booster-pack"
-    },
     "pre-order-perfect-order-premium-checklane-blister-me03-perfect-order-styles-may-vary": {
       "title": "Perfect Order Single Pack Blister  - ME03: Perfect Order -(Styles May Vary)",
       "price": 9.99,
@@ -144,18 +84,6 @@
       "price": 7.2,
       "available": true,
       "url": "https://tcg-stadium.com/products/pre-order-perfect-order-sleeved-booster-pack-me03-perfect-order-styles-may-vary"
-    },
-    "unova-heavy-hitters-premium-collection": {
-      "title": "Unova Heavy Hitters Premium Collection",
-      "price": 94.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/unova-heavy-hitters-premium-collection"
-    },
-    "pokemon-scarlet-and-violet-151-mini-tins-preorder": {
-      "title": "Pokemon: Scarlet & Violet - 151 - Mini Tin Display (10)",
-      "price": 479.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/pokemon-scarlet-and-violet-151-mini-tins-preorder"
     }
   },
   "heartbeat_test_sent": true,
