@@ -1,12 +1,6 @@
 {
   "initialized": true,
   "products": {
-    "pokemon-tcg-scarlet-violet-sv10-destined-rivals-booster-box": {
-      "title": "Pokemon TCG: Scarlet & Violet SV10 - Destined Rivals Booster Box",
-      "price": 369.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/pokemon-tcg-scarlet-violet-sv10-destined-rivals-booster-box"
-    },
     "pokemon-celebrations-mini-tin-display-8": {
       "title": "25th Celebrations Mini Tin Display",
       "price": 514.99,
@@ -18,6 +12,18 @@
       "price": 5500.0,
       "available": true,
       "url": "https://tcg-stadium.com/products/151-elite-trainer-box-case-sv-scarlet-violet-151"
+    },
+    "scarlet-violet-build-battle-box": {
+      "title": "Scarlet & Violet Build & Battle Box",
+      "price": 41.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/scarlet-violet-build-battle-box"
+    },
+    "pokemon-ss9-brilliant-stars-build-and-battle-box-preorder": {
+      "title": "Brilliant Stars Build and Battle Box",
+      "price": 69.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/pokemon-ss9-brilliant-stars-build-and-battle-box-preorder"
     },
     "mega-greninja-league-battle-deck": {
       "title": "Mega Greninja League Battle Deck",
