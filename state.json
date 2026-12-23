@@ -84,6 +84,12 @@
       "price": 4.99,
       "available": true,
       "url": "https://tcg-stadium.com/products/2022-japanese-pokemon-go-s10b-gift-campaign-blue-promo-pack"
+    },
+    "glory-of-team-rocket-japanese-booster-pack": {
+      "title": "Glory of Team Rocket Japanese Booster Pack",
+      "price": 4.5,
+      "available": false,
+      "url": "https://tcg-stadium.com/products/glory-of-team-rocket-japanese-booster-pack"
     }
   },
   "heartbeat_test_sent": true,
