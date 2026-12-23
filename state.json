@@ -76,8 +76,14 @@
     "mythical-squishy-premium-collection": {
       "title": "Small But Mighty Premium Collection",
       "price": 999.99,
-      "available": false,
+      "available": true,
       "url": "https://tcg-stadium.com/products/mythical-squishy-premium-collection"
+    },
+    "2022-japanese-pokemon-go-s10b-gift-campaign-blue-promo-pack": {
+      "title": "2022 Japanese Pok\u00e9mon GO S10b Gift Campaign Blue Promo Pack",
+      "price": 4.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/2022-japanese-pokemon-go-s10b-gift-campaign-blue-promo-pack"
     }
   },
   "heartbeat_test_sent": true,
