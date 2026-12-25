@@ -1,6 +1,24 @@
 {
   "initialized": true,
   "products": {
+    "pre-order-mega-evolution-3-pack-blister-styles-may-vary": {
+      "title": "Mega Evolution 3 Pack Blister - (Styles May Vary)",
+      "price": 39.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/pre-order-mega-evolution-3-pack-blister-styles-may-vary"
+    },
+    "pokemon-tcg-sword-shield-evolving-skies-booster-display-box-36-packs": {
+      "title": "Pok\u00e9mon TCG: Sword & Shield-Evolving Skies Booster Display Box (36 Packs)",
+      "price": 2349.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/pokemon-tcg-sword-shield-evolving-skies-booster-display-box-36-packs"
+    },
+    "mythical-squishy-premium-collection": {
+      "title": "Small But Mighty Premium Collection",
+      "price": 999.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/mythical-squishy-premium-collection"
+    },
     "pokemon-celebrations-mini-tin-display-8": {
       "title": "25th Celebrations Mini Tin Display",
       "price": 514.99,
@@ -12,12 +30,6 @@
       "price": 5500.0,
       "available": true,
       "url": "https://tcg-stadium.com/products/151-elite-trainer-box-case-sv-scarlet-violet-151"
-    },
-    "pokemon-trainers-toolkit-2021": {
-      "title": "POKEMON: TRAINER'S TOOLKIT 2021",
-      "price": 49.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/pokemon-trainers-toolkit-2021"
     },
     "mega-greninja-league-battle-deck": {
       "title": "Mega Greninja League Battle Deck",
@@ -73,18 +85,6 @@
       "available": true,
       "url": "https://tcg-stadium.com/products/pre-order-perfect-order-sleeved-booster-pack-me03-perfect-order-styles-may-vary"
     },
-    "pokemon-tcg-sword-shield-evolving-skies-booster-display-box-36-packs": {
-      "title": "Pok\u00e9mon TCG: Sword & Shield-Evolving Skies Booster Display Box (36 Packs)",
-      "price": 2349.99,
-      "available": true,
-      "url": "https://tcg-stadium.com/products/pokemon-tcg-sword-shield-evolving-skies-booster-display-box-36-packs"
-    },
-    "mythical-squishy-premium-collection": {
-      "title": "Small But Mighty Premium Collection",
-      "price": 999.99,
-      "available": true,
-      "url": "https://tcg-stadium.com/products/mythical-squishy-premium-collection"
-    },
     "2022-japanese-pokemon-go-s10b-gift-campaign-blue-promo-pack": {
       "title": "2022 Japanese Pok\u00e9mon GO S10b Gift Campaign Blue Promo Pack",
       "price": 4.99,
@@ -99,5 +99,5 @@
     }
   },
   "heartbeat_test_sent": true,
-  "last_heartbeat_slot": "2026-12-24 16:00"
+  "last_heartbeat_slot": "2026-12-24 20:00"
 }
