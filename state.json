@@ -132,6 +132,12 @@
       "price": 174.99,
       "available": true,
       "url": "https://tcg-stadium.com/products/copy-of-pokemon-scarlet-and-violet-151-booster-bundle-preorder"
+    },
+    "pokemon-japanese-space-juggler-booster-pack": {
+      "title": "Pokemon Japanese Space Juggler Booster Pack",
+      "price": 7.99,
+      "available": false,
+      "url": "https://tcg-stadium.com/products/pokemon-japanese-space-juggler-booster-pack"
     }
   },
   "heartbeat_test_sent": true,
