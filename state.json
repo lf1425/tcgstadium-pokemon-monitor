@@ -136,7 +136,7 @@
     "pokemon-japanese-space-juggler-booster-pack": {
       "title": "Pokemon Japanese Space Juggler Booster Pack",
       "price": 7.99,
-      "available": false,
+      "available": true,
       "url": "https://tcg-stadium.com/products/pokemon-japanese-space-juggler-booster-pack"
     }
   },
