@@ -91,6 +91,18 @@
       "available": true,
       "url": "https://tcg-stadium.com/products/pre-order-perfect-order-sleeved-booster-pack-me03-perfect-order-styles-may-vary"
     },
+    "pre-order-phantasmal-flames-sleeved-booster-pack-me02-styles-may-vary": {
+      "title": "Phantasmal Flames Sleeved Booster Single Pack - ME02 (Styles May Vary)",
+      "price": 10.99,
+      "available": false,
+      "url": "https://tcg-stadium.com/products/pre-order-phantasmal-flames-sleeved-booster-pack-me02-styles-may-vary"
+    },
+    "pre-order-phantasmal-flames-single-pack-blister-me02-styles-may-vary": {
+      "title": "Phantasmal Flames Single Pack Blister - ME02 (Styles May Vary)",
+      "price": 14.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/pre-order-phantasmal-flames-single-pack-blister-me02-styles-may-vary"
+    },
     "white-flare-booster-bundle": {
       "title": "White Flare Booster Bundle",
       "price": 89.99,
