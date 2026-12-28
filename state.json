@@ -73,11 +73,23 @@
       "available": true,
       "url": "https://tcg-stadium.com/products/pre-order-delta-reign-checklane-blister"
     },
+    "pre-order-pitch-black-booster-bundle": {
+      "title": "Pitch Black Booster Bundle",
+      "price": 39.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/pre-order-pitch-black-booster-bundle"
+    },
     "ascended-heroes-booster-bundle": {
       "title": "Ascended Heroes Booster Bundle",
       "price": 94.99,
       "available": true,
       "url": "https://tcg-stadium.com/products/ascended-heroes-booster-bundle"
+    },
+    "pre-order-chaos-rising-sleeved-booster-pack-me04-chaos-rising-styles-may-vary": {
+      "title": "Chaos Rising Sleeved Booster Pack - ME04: Chaos Rising (styles may vary)",
+      "price": 5.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/pre-order-chaos-rising-sleeved-booster-pack-me04-chaos-rising-styles-may-vary"
     },
     "pre-order-perfect-order-premium-checklane-blister-me03-perfect-order-styles-may-vary": {
       "title": "Perfect Order Single Pack Blister  - ME03: Perfect Order -(Styles May Vary)",
@@ -94,7 +106,7 @@
     "pre-order-phantasmal-flames-sleeved-booster-pack-me02-styles-may-vary": {
       "title": "Phantasmal Flames Sleeved Booster Single Pack - ME02 (Styles May Vary)",
       "price": 10.99,
-      "available": false,
+      "available": true,
       "url": "https://tcg-stadium.com/products/pre-order-phantasmal-flames-sleeved-booster-pack-me02-styles-may-vary"
     },
     "pre-order-phantasmal-flames-single-pack-blister-me02-styles-may-vary": {
