@@ -112,7 +112,7 @@
     "pre-order-phantasmal-flames-single-pack-blister-me02-styles-may-vary": {
       "title": "Phantasmal Flames Single Pack Blister - ME02 (Styles May Vary)",
       "price": 14.99,
-      "available": true,
+      "available": false,
       "url": "https://tcg-stadium.com/products/pre-order-phantasmal-flames-single-pack-blister-me02-styles-may-vary"
     },
     "white-flare-booster-bundle": {
@@ -159,5 +159,5 @@
     }
   },
   "heartbeat_test_sent": true,
-  "last_heartbeat_slot": "2026-12-28 08:00"
+  "last_heartbeat_slot": "2026-12-28 12:00"
 }
