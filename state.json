@@ -103,29 +103,11 @@
       "available": true,
       "url": "https://tcg-stadium.com/products/pre-order-perfect-order-sleeved-booster-pack-me03-perfect-order-styles-may-vary"
     },
-    "pre-order-phantasmal-flames-sleeved-booster-pack-me02-styles-may-vary": {
-      "title": "Phantasmal Flames Sleeved Booster Single Pack - ME02 (Styles May Vary)",
-      "price": 10.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/pre-order-phantasmal-flames-sleeved-booster-pack-me02-styles-may-vary"
-    },
-    "pre-order-phantasmal-flames-single-pack-blister-me02-styles-may-vary": {
-      "title": "Phantasmal Flames Single Pack Blister - ME02 (Styles May Vary)",
-      "price": 14.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/pre-order-phantasmal-flames-single-pack-blister-me02-styles-may-vary"
-    },
     "white-flare-booster-bundle": {
       "title": "White Flare Booster Bundle",
       "price": 89.99,
       "available": true,
       "url": "https://tcg-stadium.com/products/white-flare-booster-bundle"
-    },
-    "pokemon-tcg-scarlet-and-violet-journey-together-three-booster-blister-style-may-vary": {
-      "title": "Pokemon TCG: Scarlet and Violet Journey Together Three Booster Blister - Style May Vary",
-      "price": 25.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/pokemon-tcg-scarlet-and-violet-journey-together-three-booster-blister-style-may-vary"
     },
     "pokemon-trading-card-game-back-to-school-blister-with-pokemon-eraser-assortment": {
       "title": "Pokemon Back to School Blister with Pokemon Eraser TCG Evolving Skies Pikachu Eraser Version",
@@ -162,6 +144,12 @@
       "price": 29.99,
       "available": false,
       "url": "https://tcg-stadium.com/products/pokemon-chilling-reign-decidueye-premium-checklane-blister-factory-packaging-error-upside-down-pack"
+    },
+    "pokemon-chilling-reign-decidueye-premium-checklane-blister-factory-packaging-error-upside-down-pack-copy": {
+      "title": "Pok\u00e9mon Shrouded Fable Pecharunt 3-Pack Blister \u2013 Factory Packaging Error (All 3 Packs Upside Down)",
+      "price": 59.99,
+      "available": false,
+      "url": "https://tcg-stadium.com/products/pokemon-chilling-reign-decidueye-premium-checklane-blister-factory-packaging-error-upside-down-pack-copy"
     }
   },
   "heartbeat_test_sent": true,
