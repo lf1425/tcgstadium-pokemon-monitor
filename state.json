@@ -73,6 +73,12 @@
       "available": true,
       "url": "https://tcg-stadium.com/products/pre-order-delta-reign-checklane-blister"
     },
+    "ascended-heroes-booster-bundle": {
+      "title": "Ascended Heroes Booster Bundle",
+      "price": 94.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/ascended-heroes-booster-bundle"
+    },
     "pre-order-perfect-order-premium-checklane-blister-me03-perfect-order-styles-may-vary": {
       "title": "Perfect Order Single Pack Blister  - ME03: Perfect Order -(Styles May Vary)",
       "price": 9.99,
@@ -85,11 +91,11 @@
       "available": true,
       "url": "https://tcg-stadium.com/products/pre-order-perfect-order-sleeved-booster-pack-me03-perfect-order-styles-may-vary"
     },
-    "paldean-fates-tech-sticker-collection-styles-may-vary": {
-      "title": "Paldean Fates Tech Sticker Collection (Styles May Vary)",
-      "price": 74.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/paldean-fates-tech-sticker-collection-styles-may-vary"
+    "white-flare-booster-bundle": {
+      "title": "White Flare Booster Bundle",
+      "price": 89.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/white-flare-booster-bundle"
     },
     "pokemon-tcg-scarlet-and-violet-journey-together-three-booster-blister-style-may-vary": {
       "title": "Pokemon TCG: Scarlet and Violet Journey Together Three Booster Blister - Style May Vary",
