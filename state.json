@@ -109,6 +109,12 @@
       "available": true,
       "url": "https://tcg-stadium.com/products/white-flare-booster-bundle"
     },
+    "morpeko-v-union-special-collection-box-error-printed": {
+      "title": "RARE Morpeko V-UNION Special Collection (Box Error Printed)",
+      "price": 99.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/morpeko-v-union-special-collection-box-error-printed"
+    },
     "pokemon-trading-card-game-back-to-school-blister-with-pokemon-eraser-assortment": {
       "title": "Pokemon Back to School Blister with Pokemon Eraser TCG Evolving Skies Pikachu Eraser Version",
       "price": 79.99,
@@ -142,13 +148,13 @@
     "pokemon-chilling-reign-decidueye-premium-checklane-blister-factory-packaging-error-upside-down-pack": {
       "title": "Pok\u00e9mon Chilling Reign Decidueye Premium Checklane Blister \u2013 Factory Packaging Error (Upside Down Pack)",
       "price": 29.99,
-      "available": false,
+      "available": true,
       "url": "https://tcg-stadium.com/products/pokemon-chilling-reign-decidueye-premium-checklane-blister-factory-packaging-error-upside-down-pack"
     },
     "pokemon-chilling-reign-decidueye-premium-checklane-blister-factory-packaging-error-upside-down-pack-copy": {
       "title": "Pok\u00e9mon Shrouded Fable Pecharunt 3-Pack Blister \u2013 Factory Packaging Error (All 3 Packs Upside Down)",
       "price": 59.99,
-      "available": false,
+      "available": true,
       "url": "https://tcg-stadium.com/products/pokemon-chilling-reign-decidueye-premium-checklane-blister-factory-packaging-error-upside-down-pack-copy"
     }
   },
