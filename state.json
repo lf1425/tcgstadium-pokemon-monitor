@@ -162,6 +162,12 @@
       "price": 44.99,
       "available": true,
       "url": "https://tcg-stadium.com/products/pokemon-tcg-lechonk-back-to-school-eraser-blister-upside-down-pack-error-2023"
+    },
+    "pikachu-zekrom-gx-premium-collection": {
+      "title": "Pikachu & Zekrom GX Premium Collection",
+      "price": 279.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/pikachu-zekrom-gx-premium-collection"
     }
   },
   "heartbeat_test_sent": true,
