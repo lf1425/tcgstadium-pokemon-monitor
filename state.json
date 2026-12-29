@@ -130,7 +130,7 @@
     "pokemon-tcg-lycanroc-gx-box": {
       "title": "Pok\u00e9mon TCG: Lycanroc-GX Box",
       "price": 229.99,
-      "available": false,
+      "available": true,
       "url": "https://tcg-stadium.com/products/pokemon-tcg-lycanroc-gx-box"
     },
     "pokemon-trading-card-game-first-partner-sinnoh-region": {
@@ -198,6 +198,12 @@
       "price": 149.99,
       "available": true,
       "url": "https://tcg-stadium.com/products/pokemon-v-union-special-collection"
+    },
+    "crown-zenith-mini-tin-display": {
+      "title": "Crown Zenith Mini Tin Display",
+      "price": 479.99,
+      "available": false,
+      "url": "https://tcg-stadium.com/products/crown-zenith-mini-tin-display"
     }
   },
   "heartbeat_test_sent": true,
