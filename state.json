@@ -82,7 +82,7 @@
     "mega-zygarde-ex-premium-collection": {
       "title": "Mega Zygarde ex Premium Collection",
       "price": 39.99,
-      "available": false,
+      "available": true,
       "url": "https://tcg-stadium.com/products/mega-zygarde-ex-premium-collection"
     },
     "ascended-heroes-booster-bundle": {
@@ -126,6 +126,12 @@
       "price": 79.99,
       "available": false,
       "url": "https://tcg-stadium.com/products/pokemon-trading-card-game-back-to-school-blister-with-pokemon-eraser-assortment"
+    },
+    "pokemon-tcg-lycanroc-gx-box": {
+      "title": "Pok\u00e9mon TCG: Lycanroc-GX Box",
+      "price": 229.99,
+      "available": false,
+      "url": "https://tcg-stadium.com/products/pokemon-tcg-lycanroc-gx-box"
     },
     "pokemon-trading-card-game-first-partner-sinnoh-region": {
       "title": "Pokemon Trading Card Game First Partner Sinnoh Region",
@@ -172,25 +178,25 @@
     "pikachu-zekrom-gx-premium-collection": {
       "title": "Pikachu & Zekrom GX Premium Collection",
       "price": 279.99,
-      "available": false,
+      "available": true,
       "url": "https://tcg-stadium.com/products/pikachu-zekrom-gx-premium-collection"
     },
     "single-strike-urshifu-vmax-premium-collection": {
       "title": "Single Strike Urshifu VMAX Premium Collection",
       "price": 119.99,
-      "available": false,
+      "available": true,
       "url": "https://tcg-stadium.com/products/single-strike-urshifu-vmax-premium-collection"
     },
     "rapid-strike-urshifu-vmax-premium-collection": {
       "title": "Rapid Strike Urshifu VMAX Premium Collection",
       "price": 119.99,
-      "available": false,
+      "available": true,
       "url": "https://tcg-stadium.com/products/rapid-strike-urshifu-vmax-premium-collection"
     },
     "pokemon-v-union-special-collection": {
       "title": "Pokemon Trading Card Game V-Union Special Collection (1) - Style May Vary",
       "price": 149.99,
-      "available": false,
+      "available": true,
       "url": "https://tcg-stadium.com/products/pokemon-v-union-special-collection"
     }
   },
