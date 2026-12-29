@@ -202,7 +202,7 @@
     "crown-zenith-mini-tin-display": {
       "title": "Crown Zenith Mini Tin Display",
       "price": 479.99,
-      "available": false,
+      "available": true,
       "url": "https://tcg-stadium.com/products/crown-zenith-mini-tin-display"
     }
   },
