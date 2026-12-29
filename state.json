@@ -76,7 +76,7 @@
     "pre-order-pitch-black-booster-bundle": {
       "title": "Pitch Black Booster Bundle",
       "price": 39.99,
-      "available": true,
+      "available": false,
       "url": "https://tcg-stadium.com/products/pre-order-pitch-black-booster-bundle"
     },
     "ascended-heroes-booster-bundle": {
