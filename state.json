@@ -79,6 +79,12 @@
       "available": false,
       "url": "https://tcg-stadium.com/products/pre-order-pitch-black-booster-bundle"
     },
+    "mega-zygarde-ex-premium-collection": {
+      "title": "Mega Zygarde ex Premium Collection",
+      "price": 39.99,
+      "available": false,
+      "url": "https://tcg-stadium.com/products/mega-zygarde-ex-premium-collection"
+    },
     "ascended-heroes-booster-bundle": {
       "title": "Ascended Heroes Booster Bundle",
       "price": 94.99,
@@ -180,6 +186,12 @@
       "price": 119.99,
       "available": false,
       "url": "https://tcg-stadium.com/products/rapid-strike-urshifu-vmax-premium-collection"
+    },
+    "pokemon-v-union-special-collection": {
+      "title": "Pokemon Trading Card Game V-Union Special Collection (1) - Style May Vary",
+      "price": 149.99,
+      "available": false,
+      "url": "https://tcg-stadium.com/products/pokemon-v-union-special-collection"
     }
   },
   "heartbeat_test_sent": true,
