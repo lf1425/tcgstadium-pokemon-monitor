@@ -166,13 +166,13 @@
     "single-strike-urshifu-vmax-premium-collection": {
       "title": "Single Strike Urshifu VMAX Premium Collection",
       "price": 119.99,
-      "available": true,
+      "available": false,
       "url": "https://tcg-stadium.com/products/single-strike-urshifu-vmax-premium-collection"
     },
     "rapid-strike-urshifu-vmax-premium-collection": {
       "title": "Rapid Strike Urshifu VMAX Premium Collection",
       "price": 119.99,
-      "available": true,
+      "available": false,
       "url": "https://tcg-stadium.com/products/rapid-strike-urshifu-vmax-premium-collection"
     },
     "pokemon-v-union-special-collection": {
