@@ -157,23 +157,11 @@
       "available": true,
       "url": "https://tcg-stadium.com/products/copy-of-pokemon-scarlet-and-violet-151-booster-bundle-preorder"
     },
-    "pokemon-japanese-space-juggler-booster-pack": {
-      "title": "Pokemon Japanese Space Juggler Booster Pack",
-      "price": 7.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/pokemon-japanese-space-juggler-booster-pack"
-    },
     "pokemon-tcg-lechonk-back-to-school-eraser-blister-upside-down-pack-error-2023": {
       "title": "Pok\u00e9mon TCG: Lechonk Back to School Eraser Blister \u2013 Upside-Down Pack Error (2023)",
       "price": 44.99,
       "available": true,
       "url": "https://tcg-stadium.com/products/pokemon-tcg-lechonk-back-to-school-eraser-blister-upside-down-pack-error-2023"
-    },
-    "pikachu-zekrom-gx-premium-collection": {
-      "title": "Pikachu & Zekrom GX Premium Collection",
-      "price": 279.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/pikachu-zekrom-gx-premium-collection"
     },
     "single-strike-urshifu-vmax-premium-collection": {
       "title": "Single Strike Urshifu VMAX Premium Collection",
@@ -192,12 +180,6 @@
       "price": 149.99,
       "available": true,
       "url": "https://tcg-stadium.com/products/pokemon-v-union-special-collection"
-    },
-    "crown-zenith-mini-tin-display": {
-      "title": "Crown Zenith Mini Tin Display",
-      "price": 479.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/crown-zenith-mini-tin-display"
     }
   },
   "heartbeat_test_sent": true,
