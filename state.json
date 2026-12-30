@@ -172,7 +172,7 @@
     "pikachu-zekrom-gx-premium-collection": {
       "title": "Pikachu & Zekrom GX Premium Collection",
       "price": 279.99,
-      "available": true,
+      "available": false,
       "url": "https://tcg-stadium.com/products/pikachu-zekrom-gx-premium-collection"
     },
     "single-strike-urshifu-vmax-premium-collection": {
