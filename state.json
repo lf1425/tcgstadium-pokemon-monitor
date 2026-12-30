@@ -178,7 +178,7 @@
     "pokemon-v-union-special-collection": {
       "title": "Pokemon Trading Card Game V-Union Special Collection (1) - Style May Vary",
       "price": 149.99,
-      "available": true,
+      "available": false,
       "url": "https://tcg-stadium.com/products/pokemon-v-union-special-collection"
     }
   },
