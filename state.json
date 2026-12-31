@@ -1,6 +1,36 @@
 {
   "initialized": true,
   "products": {
+    "pre-order-mega-rayquaza-premium-tournament-collection-copy": {
+      "title": "(PRE-ORDER) Pokemon Day 2027 Collection",
+      "price": 94.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/pre-order-mega-rayquaza-premium-tournament-collection-copy"
+    },
+    "pre-order-mega-rayquaza-premium-tournament-collection": {
+      "title": "(PRE-ORDER) Mega Rayquaza Premium Tournament Collection",
+      "price": 94.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/pre-order-mega-rayquaza-premium-tournament-collection"
+    },
+    "pre-order-flowing-fists-elite-trainer-box": {
+      "title": "(PRE-ORDER) Flowing Fists Elite Trainer Box",
+      "price": 69.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/pre-order-flowing-fists-elite-trainer-box"
+    },
+    "pre-order-flowing-fists-booster-box": {
+      "title": "(PRE-ORDER) Flowing Fists Booster Box",
+      "price": 179.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/pre-order-flowing-fists-booster-box"
+    },
+    "pre-order-flowing-fists-elite-trainer-box-copy": {
+      "title": "(PRE-ORDER) Flowing Fists Booster Bundle",
+      "price": 39.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/pre-order-flowing-fists-elite-trainer-box-copy"
+    },
     "pre-order-mega-evolution-3-pack-blister-styles-may-vary": {
       "title": "Mega Evolution 3 Pack Blister - (Styles May Vary)",
       "price": 39.99,
@@ -45,7 +75,7 @@
     },
     "shrouded-fable-kingdra-or-greninja-special-illustration-collection-styles-may-vary": {
       "title": "Shrouded Fable Kingdra or Greninja Special Illustration Collection (styles may vary)",
-      "price": 199.99,
+      "price": 179.99,
       "available": true,
       "url": "https://tcg-stadium.com/products/shrouded-fable-kingdra-or-greninja-special-illustration-collection-styles-may-vary"
     },
@@ -72,30 +102,6 @@
       "price": 5.49,
       "available": true,
       "url": "https://tcg-stadium.com/products/pre-order-delta-reign-checklane-blister"
-    },
-    "pre-order-pitch-black-booster-bundle": {
-      "title": "Pitch Black Booster Bundle",
-      "price": 39.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/pre-order-pitch-black-booster-bundle"
-    },
-    "mega-zygarde-ex-premium-collection": {
-      "title": "Mega Zygarde ex Premium Collection",
-      "price": 39.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/mega-zygarde-ex-premium-collection"
-    },
-    "ascended-heroes-booster-bundle": {
-      "title": "Ascended Heroes Booster Bundle",
-      "price": 94.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/ascended-heroes-booster-bundle"
-    },
-    "pre-order-chaos-rising-sleeved-booster-pack-me04-chaos-rising-styles-may-vary": {
-      "title": "Chaos Rising Sleeved Booster Pack - ME04: Chaos Rising (styles may vary)",
-      "price": 5.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/pre-order-chaos-rising-sleeved-booster-pack-me04-chaos-rising-styles-may-vary"
     },
     "pre-order-perfect-order-premium-checklane-blister-me03-perfect-order-styles-may-vary": {
       "title": "Perfect Order Single Pack Blister  - ME03: Perfect Order -(Styles May Vary)",
@@ -162,18 +168,6 @@
       "price": 44.99,
       "available": true,
       "url": "https://tcg-stadium.com/products/pokemon-tcg-lechonk-back-to-school-eraser-blister-upside-down-pack-error-2023"
-    },
-    "single-strike-urshifu-vmax-premium-collection": {
-      "title": "Single Strike Urshifu VMAX Premium Collection",
-      "price": 119.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/single-strike-urshifu-vmax-premium-collection"
-    },
-    "rapid-strike-urshifu-vmax-premium-collection": {
-      "title": "Rapid Strike Urshifu VMAX Premium Collection",
-      "price": 119.99,
-      "available": false,
-      "url": "https://tcg-stadium.com/products/rapid-strike-urshifu-vmax-premium-collection"
     },
     "pokemon-v-union-special-collection": {
       "title": "Pokemon Trading Card Game V-Union Special Collection (1) - Style May Vary",
