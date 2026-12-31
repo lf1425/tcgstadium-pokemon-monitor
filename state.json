@@ -136,7 +136,7 @@
     "pokemon-tcg-lycanroc-gx-box": {
       "title": "Pok\u00e9mon TCG: Lycanroc-GX Box",
       "price": 229.99,
-      "available": true,
+      "available": false,
       "url": "https://tcg-stadium.com/products/pokemon-tcg-lycanroc-gx-box"
     },
     "pokemon-trading-card-game-first-partner-sinnoh-region": {
