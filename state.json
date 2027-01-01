@@ -100,7 +100,7 @@
     "pre-order-30th-celebration-ex-box-styles-may-vary-copy": {
       "title": "30th Celebration Poster Collection",
       "price": 27.99,
-      "available": true,
+      "available": false,
       "url": "https://tcg-stadium.com/products/pre-order-30th-celebration-ex-box-styles-may-vary-copy"
     },
     "pre-order-perfect-order-premium-checklane-blister-me03-perfect-order-styles-may-vary": {
@@ -186,6 +186,12 @@
       "price": 199.99,
       "available": false,
       "url": "https://tcg-stadium.com/products/hidden-fates-charizard-gx-tin"
+    },
+    "hidden-fates-raichu-gx-tin": {
+      "title": "Hidden Fates Raichu GX Tin",
+      "price": 179.99,
+      "available": false,
+      "url": "https://tcg-stadium.com/products/hidden-fates-raichu-gx-tin"
     }
   },
   "heartbeat_test_sent": true,
