@@ -180,6 +180,12 @@
       "price": 149.99,
       "available": false,
       "url": "https://tcg-stadium.com/products/pokemon-v-union-special-collection"
+    },
+    "hidden-fates-charizard-gx-tin": {
+      "title": "Hidden Fates Charizard GX Tin",
+      "price": 199.99,
+      "available": false,
+      "url": "https://tcg-stadium.com/products/hidden-fates-charizard-gx-tin"
     }
   },
   "heartbeat_test_sent": true,
