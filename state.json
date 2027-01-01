@@ -130,7 +130,7 @@
     "pokemon-trading-card-game-mimikyu-ex-box": {
       "title": "Pokemon Trading Card Game: Mimikyu Ex Box",
       "price": 104.99,
-      "available": true,
+      "available": false,
       "url": "https://tcg-stadium.com/products/pokemon-trading-card-game-mimikyu-ex-box"
     },
     "pokemon-trading-card-game-back-to-school-blister-with-pokemon-eraser-assortment": {
@@ -195,5 +195,5 @@
     }
   },
   "heartbeat_test_sent": true,
-  "last_heartbeat_slot": "2026-12-31 20:00"
+  "last_heartbeat_slot": "2027-01-01 00:00"
 }
