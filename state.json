@@ -184,13 +184,13 @@
     "hidden-fates-charizard-gx-tin": {
       "title": "Hidden Fates Charizard GX Tin",
       "price": 199.99,
-      "available": false,
+      "available": true,
       "url": "https://tcg-stadium.com/products/hidden-fates-charizard-gx-tin"
     },
     "hidden-fates-raichu-gx-tin": {
       "title": "Hidden Fates Raichu GX Tin",
       "price": 179.99,
-      "available": false,
+      "available": true,
       "url": "https://tcg-stadium.com/products/hidden-fates-raichu-gx-tin"
     }
   },
