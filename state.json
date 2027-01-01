@@ -145,6 +145,12 @@
       "available": true,
       "url": "https://tcg-stadium.com/products/pokemon-scarlet-and-violet-151-zapdos-ex-box-preorder"
     },
+    "pokemon-crown-zenith-morpeko-v-union-premium-playmat-collection-preorder": {
+      "title": "Pokemon: Crown Zenith - Morpeko V-Union - Premium Playmat Collection",
+      "price": 149.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/pokemon-crown-zenith-morpeko-v-union-premium-playmat-collection-preorder"
+    },
     "pokemon-trading-card-game-mimikyu-ex-box": {
       "title": "Pokemon Trading Card Game: Mimikyu Ex Box",
       "price": 104.99,
@@ -210,6 +216,18 @@
       "price": 179.99,
       "available": true,
       "url": "https://tcg-stadium.com/products/hidden-fates-raichu-gx-tin"
+    },
+    "pokemon-morpeko-v-union-special-collection-preorder": {
+      "title": "POKEMON: MORPEKO V-UNION - SPECIAL COLLECTION",
+      "price": 99.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/pokemon-morpeko-v-union-special-collection-preorder"
+    },
+    "pokemon-pokemon-go-radiant-eevee-premium-collection-preorder": {
+      "title": "POKEMON: POKEMON GO - RADIANT EEVEE - PREMIUM COLLECTION",
+      "price": 164.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/pokemon-pokemon-go-radiant-eevee-premium-collection-preorder"
     }
   },
   "heartbeat_test_sent": true,
