@@ -100,7 +100,7 @@
     "pre-order-30th-celebration-ex-box-styles-may-vary-copy": {
       "title": "30th Celebration Poster Collection",
       "price": 27.99,
-      "available": false,
+      "available": true,
       "url": "https://tcg-stadium.com/products/pre-order-30th-celebration-ex-box-styles-may-vary-copy"
     },
     "pre-order-perfect-order-premium-checklane-blister-me03-perfect-order-styles-may-vary": {
@@ -126,6 +126,12 @@
       "price": 99.99,
       "available": false,
       "url": "https://tcg-stadium.com/products/morpeko-v-union-special-collection-box-error-printed"
+    },
+    "pokemon-trading-card-game-mimikyu-ex-box": {
+      "title": "Pokemon Trading Card Game: Mimikyu Ex Box",
+      "price": 104.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/pokemon-trading-card-game-mimikyu-ex-box"
     },
     "pokemon-trading-card-game-back-to-school-blister-with-pokemon-eraser-assortment": {
       "title": "Pokemon Back to School Blister with Pokemon Eraser TCG Evolving Skies Pikachu Eraser Version",
