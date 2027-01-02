@@ -169,6 +169,12 @@
       "available": false,
       "url": "https://tcg-stadium.com/products/pokemon-tcg-lycanroc-gx-box"
     },
+    "pokemon-trading-card-game-eevee-evolution-vmax-collection-booster-pack-set-of-3": {
+      "title": "Pokemon Trading Card Game Eevee Evolution VMAX Collection (Random)",
+      "price": 314.99,
+      "available": true,
+      "url": "https://tcg-stadium.com/products/pokemon-trading-card-game-eevee-evolution-vmax-collection-booster-pack-set-of-3"
+    },
     "marnie-premium-tournament-collection-box": {
       "title": "Marnie Premium Tournament Collection Box",
       "price": 99.99,
@@ -232,7 +238,7 @@
     "marnie-champions-path-premium-collection": {
       "title": "Marnie Champion's Path Premium Collection",
       "price": 149.99,
-      "available": false,
+      "available": true,
       "url": "https://tcg-stadium.com/products/marnie-champions-path-premium-collection"
     }
   },
